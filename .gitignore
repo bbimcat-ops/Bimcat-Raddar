@@ -1,0 +1,67 @@
+# ========================================
+# Android / Kotlin / Gradle / Studio
+# ========================================
+
+# Gradle files
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration
+local.properties
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+*.ipr
+*.iws
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/gradle.xml
+.idea/**/libraries
+.idea/**/caches
+.idea/**/assetWizardSettings.xml
+.idea/**/modules.xml
+.idea/**/navEditor.xml
+.idea/**/deploymentTargetDropLocation.xml
+
+# Android captures
+captures/
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# External native build
+.externalNativeBuild/
+.cxx/
+
+# Logs
+*.log
+
+# Kotlin
+.caches/
+.kotlinc/
+
+# Proguard / R8
+/proguard-rules.pro
+/outputs/
+
+# Test results
+/test-results/
+*.test
+
+# Misc
+*.orig
+*.hprof
+
+# Avoid uploading large Gradle/Android SDK dependencies
+**/caches/
+**/*.jar
+**/*.zip
+**/*.aar
+
+# Avo
